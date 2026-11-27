@@ -158,3 +158,4 @@
 - [facade and signboard cleaning uae](facade-and-signboard-cleaning-uae-2) — [https://alyosr.ae/en/services/signboard-facade-cleaning-services/](https://alyosr.ae/en/services/signboard-facade-cleaning-services/)
 - [شركة تنظيف واجهات زجاج في دبي](cleaning-wajhat-zjaj-dubai-2) — [https://alyosr.ae/services/signboard-facade-cleaning-services/dubai/](https://alyosr.ae/services/signboard-facade-cleaning-services/dubai/)
 - [facade cleaning dubai](facade-cleaning-dubai-2) — [https://alyosr.ae/en/services/signboard-facade-cleaning-services/dubai/](https://alyosr.ae/en/services/signboard-facade-cleaning-services/dubai/)
+- [شركة تنظيف واجهات في أبوظبي](cleaning-wajhat-abudhabi-2) — [https://alyosr.ae/services/signboard-facade-cleaning-services/abu-dhabi/](https://alyosr.ae/services/signboard-facade-cleaning-services/abu-dhabi/)
