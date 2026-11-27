@@ -147,3 +147,4 @@
 - [شركة مكافحة الرمة في الشارقة](control-rmh-sharjah-2) — [https://alyosr.ae/services/termite-control-services/sharjah/](https://alyosr.ae/services/termite-control-services/sharjah/)
 - [termite control sharjah](termite-control-sharjah-2) — [https://alyosr.ae/en/services/termite-control-services/sharjah/](https://alyosr.ae/en/services/termite-control-services/sharjah/)
 - [شركة تعقيم وتطهير منازل وشركات في الإمارات](sanitizing-wtthyr-home-companies-uae-2) — [https://alyosr.ae/services/disinfection-sterilization-services/](https://alyosr.ae/services/disinfection-sterilization-services/)
+- [disinfection and sterilization services uae](disinfection-and-sterilization-services-uae-2) — [https://alyosr.ae/en/services/disinfection-sterilization-services/](https://alyosr.ae/en/services/disinfection-sterilization-services/)
