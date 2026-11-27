@@ -162,3 +162,4 @@
 - [facade cleaning abu dhabi](facade-cleaning-abu-dhabi-2) — [https://alyosr.ae/en/services/signboard-facade-cleaning-services/abu-dhabi/](https://alyosr.ae/en/services/signboard-facade-cleaning-services/abu-dhabi/)
 - [شركة تنظيف واجهات في الشارقة](cleaning-wajhat-sharjah-2) — [https://alyosr.ae/services/signboard-facade-cleaning-services/sharjah/](https://alyosr.ae/services/signboard-facade-cleaning-services/sharjah/)
 - [facade cleaning sharjah](facade-cleaning-sharjah-2) — [https://alyosr.ae/en/services/signboard-facade-cleaning-services/sharjah/](https://alyosr.ae/en/services/signboard-facade-cleaning-services/sharjah/)
+- [شركة تنظيف في العين](cleaning-alain-2) — [https://alyosr.ae/services/cleaning-services/abu-dhabi/al-ain/](https://alyosr.ae/services/cleaning-services/abu-dhabi/al-ain/)
