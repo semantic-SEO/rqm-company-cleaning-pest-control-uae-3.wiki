@@ -154,3 +154,4 @@
 - [disinfection services abu dhabi](disinfection-services-abu-dhabi-2) — [https://alyosr.ae/en/services/disinfection-sterilization-services/abu-dhabi/](https://alyosr.ae/en/services/disinfection-sterilization-services/abu-dhabi/)
 - [شركة تعقيم في الشارقة](sanitizing-sharjah-2) — [https://alyosr.ae/services/disinfection-sterilization-services/sharjah/](https://alyosr.ae/services/disinfection-sterilization-services/sharjah/)
 - [disinfection services sharjah](disinfection-services-sharjah-2) — [https://alyosr.ae/en/services/disinfection-sterilization-services/sharjah/](https://alyosr.ae/en/services/disinfection-sterilization-services/sharjah/)
+- [شركة تنظيف واجهات مباني ولوحات إعلانية في الإمارات](cleaning-wajhat-mbany-wlwhat-aalanyh-uae-2) — [https://alyosr.ae/services/signboard-facade-cleaning-services/](https://alyosr.ae/services/signboard-facade-cleaning-services/)
