@@ -145,3 +145,4 @@
 - [شركة مكافحة الرمة في أبوظبي](control-rmh-abudhabi-2) — [https://alyosr.ae/services/termite-control-services/abu-dhabi/](https://alyosr.ae/services/termite-control-services/abu-dhabi/)
 - [termite control abu dhabi](termite-control-abu-dhabi-2) — [https://alyosr.ae/en/services/termite-control-services/abu-dhabi/](https://alyosr.ae/en/services/termite-control-services/abu-dhabi/)
 - [شركة مكافحة الرمة في الشارقة](control-rmh-sharjah-2) — [https://alyosr.ae/services/termite-control-services/sharjah/](https://alyosr.ae/services/termite-control-services/sharjah/)
+- [termite control sharjah](termite-control-sharjah-2) — [https://alyosr.ae/en/services/termite-control-services/sharjah/](https://alyosr.ae/en/services/termite-control-services/sharjah/)
