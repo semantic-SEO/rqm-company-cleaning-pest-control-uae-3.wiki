@@ -137,3 +137,4 @@
 
 ---
 **اليسر الذهبية** · [رابط الموسوعة المباشر](https://github-wiki-see.page/m/semantic-SEO/rqm-company-cleaning-pest-control-uae-3/wiki) · [الموقع الرسمي](https://alyosr.ae/)
+- [pigeon control sharjah](pigeon-control-sharjah-2) — [https://alyosr.ae/en/services/pigeon-control-services/sharjah/](https://alyosr.ae/en/services/pigeon-control-services/sharjah/)
