@@ -170,3 +170,4 @@
 - [شركة تنظيف في الخليج التجاري دبي](cleaning-khlyj-tjary-dubai-2) — [https://alyosr.ae/services/cleaning-services/dubai/business-bay/](https://alyosr.ae/services/cleaning-services/dubai/business-bay/)
 - [أسعار مكافحة الحشرات في دبي](prices-pest-control-dubai-2) — [https://alyosr.ae/blog/pest-control-cost-dubai-2025/](https://alyosr.ae/blog/pest-control-cost-dubai-2025/)
 - [dubai pest control pricing municipality guide](dubai-pest-control-pricing-municipality-guide-2) — [https://alyosr.ae/en/blog/dubai-pest-control-pricing-municipality-guide-2026/](https://alyosr.ae/en/blog/dubai-pest-control-pricing-municipality-guide-2026/)
+- [تنظيف خزانات المياه البلاستيكية والخرسانية](cleaning-tanks-water-blastykyh-khrsanyh-2) — [https://alyosr.ae/blog/tanks-washing-plastic-concrete-uae-guide/](https://alyosr.ae/blog/tanks-washing-plastic-concrete-uae-guide/)
