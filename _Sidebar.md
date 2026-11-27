@@ -85,3 +85,4 @@
 - [أسعار مكافحة الحشرات في دبي](prices-pest-control-dubai-2)
 - [dubai pest control pricing municipality guide](dubai-pest-control-pricing-municipality-guide-2)
 - [تنظيف خزانات المياه البلاستيكية والخرسانية](cleaning-tanks-water-blastykyh-khrsanyh-2)
+- [علاج النمل الأبيض قبل البناء في الإمارات](alaj-ants-abyd-bna-uae-2)
