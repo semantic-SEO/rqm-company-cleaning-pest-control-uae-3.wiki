@@ -164,3 +164,4 @@
 - [facade cleaning sharjah](facade-cleaning-sharjah-2) — [https://alyosr.ae/en/services/signboard-facade-cleaning-services/sharjah/](https://alyosr.ae/en/services/signboard-facade-cleaning-services/sharjah/)
 - [شركة تنظيف في العين](cleaning-alain-2) — [https://alyosr.ae/services/cleaning-services/abu-dhabi/al-ain/](https://alyosr.ae/services/cleaning-services/abu-dhabi/al-ain/)
 - [شركة مكافحة حشرات في العين](pest-control-alain-2) — [https://alyosr.ae/services/pest-control-services/abu-dhabi/al-ain/](https://alyosr.ae/services/pest-control-services/abu-dhabi/al-ain/)
+- [شركة مكافحة الرمة في العين](control-rmh-alain-2) — [https://alyosr.ae/services/termite-control-services/abu-dhabi/al-ain/](https://alyosr.ae/services/termite-control-services/abu-dhabi/al-ain/)

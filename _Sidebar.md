@@ -78,3 +78,4 @@
 - [facade cleaning sharjah](facade-cleaning-sharjah-2)
 - [شركة تنظيف في العين](cleaning-alain-2)
 - [شركة مكافحة حشرات في العين](pest-control-alain-2)
+- [شركة مكافحة الرمة في العين](control-rmh-alain-2)
