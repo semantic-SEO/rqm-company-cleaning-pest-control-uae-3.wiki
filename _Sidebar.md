@@ -82,3 +82,4 @@
 - [شركة تنظيف في البرشاء دبي](cleaning-brsha-dubai-2)
 - [شركة مكافحة حشرات في البرشاء دبي](pest-control-brsha-dubai-2)
 - [شركة تنظيف في الخليج التجاري دبي](cleaning-khlyj-tjary-dubai-2)
+- [أسعار مكافحة الحشرات في دبي](prices-pest-control-dubai-2)

@@ -168,3 +168,4 @@
 - [شركة تنظيف في البرشاء دبي](cleaning-brsha-dubai-2) — [https://alyosr.ae/services/cleaning-services/dubai/al-barsha/](https://alyosr.ae/services/cleaning-services/dubai/al-barsha/)
 - [شركة مكافحة حشرات في البرشاء دبي](pest-control-brsha-dubai-2) — [https://alyosr.ae/services/pest-control-services/dubai/al-barsha/](https://alyosr.ae/services/pest-control-services/dubai/al-barsha/)
 - [شركة تنظيف في الخليج التجاري دبي](cleaning-khlyj-tjary-dubai-2) — [https://alyosr.ae/services/cleaning-services/dubai/business-bay/](https://alyosr.ae/services/cleaning-services/dubai/business-bay/)
+- [أسعار مكافحة الحشرات في دبي](prices-pest-control-dubai-2) — [https://alyosr.ae/blog/pest-control-cost-dubai-2025/](https://alyosr.ae/blog/pest-control-cost-dubai-2025/)
