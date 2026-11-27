@@ -165,3 +165,4 @@
 - [شركة تنظيف في العين](cleaning-alain-2) — [https://alyosr.ae/services/cleaning-services/abu-dhabi/al-ain/](https://alyosr.ae/services/cleaning-services/abu-dhabi/al-ain/)
 - [شركة مكافحة حشرات في العين](pest-control-alain-2) — [https://alyosr.ae/services/pest-control-services/abu-dhabi/al-ain/](https://alyosr.ae/services/pest-control-services/abu-dhabi/al-ain/)
 - [شركة مكافحة الرمة في العين](control-rmh-alain-2) — [https://alyosr.ae/services/termite-control-services/abu-dhabi/al-ain/](https://alyosr.ae/services/termite-control-services/abu-dhabi/al-ain/)
+- [شركة تنظيف في البرشاء دبي](cleaning-brsha-dubai-2) — [https://alyosr.ae/services/cleaning-services/dubai/al-barsha/](https://alyosr.ae/services/cleaning-services/dubai/al-barsha/)
