@@ -155,3 +155,4 @@
 - [شركة تعقيم في الشارقة](sanitizing-sharjah-2) — [https://alyosr.ae/services/disinfection-sterilization-services/sharjah/](https://alyosr.ae/services/disinfection-sterilization-services/sharjah/)
 - [disinfection services sharjah](disinfection-services-sharjah-2) — [https://alyosr.ae/en/services/disinfection-sterilization-services/sharjah/](https://alyosr.ae/en/services/disinfection-sterilization-services/sharjah/)
 - [شركة تنظيف واجهات مباني ولوحات إعلانية في الإمارات](cleaning-wajhat-mbany-wlwhat-aalanyh-uae-2) — [https://alyosr.ae/services/signboard-facade-cleaning-services/](https://alyosr.ae/services/signboard-facade-cleaning-services/)
+- [facade and signboard cleaning uae](facade-and-signboard-cleaning-uae-2) — [https://alyosr.ae/en/services/signboard-facade-cleaning-services/](https://alyosr.ae/en/services/signboard-facade-cleaning-services/)
