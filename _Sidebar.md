@@ -86,3 +86,4 @@
 - [dubai pest control pricing municipality guide](dubai-pest-control-pricing-municipality-guide-2)
 - [تنظيف خزانات المياه البلاستيكية والخرسانية](cleaning-tanks-water-blastykyh-khrsanyh-2)
 - [علاج النمل الأبيض قبل البناء في الإمارات](alaj-ants-abyd-bna-uae-2)
+- [التخلص من بق الفراش في دبي](tkhls-bedbug-frash-dubai-2)

@@ -172,3 +172,4 @@
 - [dubai pest control pricing municipality guide](dubai-pest-control-pricing-municipality-guide-2) — [https://alyosr.ae/en/blog/dubai-pest-control-pricing-municipality-guide-2026/](https://alyosr.ae/en/blog/dubai-pest-control-pricing-municipality-guide-2026/)
 - [تنظيف خزانات المياه البلاستيكية والخرسانية](cleaning-tanks-water-blastykyh-khrsanyh-2) — [https://alyosr.ae/blog/tanks-washing-plastic-concrete-uae-guide/](https://alyosr.ae/blog/tanks-washing-plastic-concrete-uae-guide/)
 - [علاج النمل الأبيض قبل البناء في الإمارات](alaj-ants-abyd-bna-uae-2) — [https://alyosr.ae/blog/pre-construction-termite-soil-treatment-uae/](https://alyosr.ae/blog/pre-construction-termite-soil-treatment-uae/)
+- [التخلص من بق الفراش في دبي](tkhls-bedbug-frash-dubai-2) — [https://alyosr.ae/blog/what-to-do-bed-bugs-dubai/](https://alyosr.ae/blog/what-to-do-bed-bugs-dubai/)
