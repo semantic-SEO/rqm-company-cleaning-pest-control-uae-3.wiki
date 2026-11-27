@@ -140,3 +140,4 @@
 - [pigeon control sharjah](pigeon-control-sharjah-2) — [https://alyosr.ae/en/services/pigeon-control-services/sharjah/](https://alyosr.ae/en/services/pigeon-control-services/sharjah/)
 - [شركة مكافحة الرمة والنمل الأبيض في الإمارات](control-rmh-ants-abyd-uae-2) — [https://alyosr.ae/services/termite-control-services/](https://alyosr.ae/services/termite-control-services/)
 - [termite control services uae](termite-control-services-uae-2) — [https://alyosr.ae/en/services/termite-control-services/](https://alyosr.ae/en/services/termite-control-services/)
+- [شركة مكافحة الرمة في دبي](control-rmh-dubai-2) — [https://alyosr.ae/services/termite-control-services/dubai/](https://alyosr.ae/services/termite-control-services/dubai/)
