@@ -150,3 +150,4 @@
 - [disinfection and sterilization services uae](disinfection-and-sterilization-services-uae-2) — [https://alyosr.ae/en/services/disinfection-sterilization-services/](https://alyosr.ae/en/services/disinfection-sterilization-services/)
 - [شركة تعقيم في دبي](sanitizing-dubai-2) — [https://alyosr.ae/services/disinfection-sterilization-services/dubai/](https://alyosr.ae/services/disinfection-sterilization-services/dubai/)
 - [disinfection services dubai](disinfection-services-dubai-2) — [https://alyosr.ae/en/services/disinfection-sterilization-services/dubai/](https://alyosr.ae/en/services/disinfection-sterilization-services/dubai/)
+- [شركة تعقيم في أبوظبي](sanitizing-abudhabi-2) — [https://alyosr.ae/services/disinfection-sterilization-services/abu-dhabi/](https://alyosr.ae/services/disinfection-sterilization-services/abu-dhabi/)
