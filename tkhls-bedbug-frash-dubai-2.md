@@ -56,5 +56,10 @@
 - 💬 **تواصل عبر واتساب:** [اضغط هنا للمراسلة](https://wa.me/971501415379)
 - 📱 **حسابات التواصل الاجتماعي:** [فيسبوك](https://www.facebook.com/alyosr.ae) · [إنستغرام](https://www.instagram.com/alyusr_cleaning) · [إكس (تويتر)](https://x.com/alyosruae) · [يوتيوب](https://www.youtube.com/@alyosrae) · [تيك توك](https://www.tiktok.com/@el.yusr_cleaning_uae)
 
+## أدلة وخدمات ذات صلة
+
+- [disinfection services dubai](disinfection-services-dubai-2)
+
+
 ---
 [🏠 العودة إلى الفهرس الرئيسي للموسوعة](Home)

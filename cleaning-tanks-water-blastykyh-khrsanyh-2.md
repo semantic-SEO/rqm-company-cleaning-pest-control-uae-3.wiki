@@ -60,5 +60,11 @@
 - 💬 **تواصل عبر واتساب:** [اضغط هنا للمراسلة](https://wa.me/971501415379)
 - 📱 **حسابات التواصل الاجتماعي:** [فيسبوك](https://www.facebook.com/alyosr.ae) · [إنستغرام](https://www.instagram.com/alyusr_cleaning) · [إكس (تويتر)](https://x.com/alyosruae) · [يوتيوب](https://www.youtube.com/@alyosrae) · [تيك توك](https://www.tiktok.com/@el.yusr_cleaning_uae)
 
+## أدلة وخدمات ذات صلة
+
+- [disinfection and sterilization services uae](disinfection-and-sterilization-services-uae-2)
+- [علاج النمل الأبيض قبل البناء في الإمارات](alaj-ants-abyd-bna-uae-2)
+
+
 ---
 [🏠 العودة إلى الفهرس الرئيسي للموسوعة](Home)

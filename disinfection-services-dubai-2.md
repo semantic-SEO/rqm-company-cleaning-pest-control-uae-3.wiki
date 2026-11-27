@@ -66,5 +66,10 @@ For safety reasons, it is usually recommended that occupants stay clear of the a
 - 💬 **WhatsApp Support:** [Message on WhatsApp](https://wa.me/971501415379)
 - 📱 **Social Channels:** [Facebook](https://www.facebook.com/alyosr.ae) · [Instagram](https://www.instagram.com/alyusr_cleaning) · [X (Twitter)](https://x.com/alyosruae) · [YouTube](https://www.youtube.com/@alyosrae) · [TikTok](https://www.tiktok.com/@el.yusr_cleaning_uae)
 
+## Related Guides & Services
+
+- [التخلص من بق الفراش في دبي](tkhls-bedbug-frash-dubai-2)
+
+
 ---
 [🏠 Back to Main Wiki Index](Home)
