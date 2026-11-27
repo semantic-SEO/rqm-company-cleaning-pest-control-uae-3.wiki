@@ -49,7 +49,7 @@
 ## روابط الوصول السريع
 
 - 🌐 **صفحة الدليل الكامل (GitHub Pages):** [https://semantic-seo.github.io/cleaning-pest-control-uae-3/](https://semantic-seo.github.io/cleaning-pest-control-uae-3/)
-- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/semantic-SEO/cleaning-pest-control-uae-3/wiki](https://github-wiki-see.page/m/semantic-SEO/cleaning-pest-control-uae-3/wiki)
+- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/semantic-SEO/rqm-company-cleaning-pest-control-uae-3/wiki/cleaning-pest-control-uae-3](https://github-wiki-see.page/m/semantic-SEO/rqm-company-cleaning-pest-control-uae-3/wiki/cleaning-pest-control-uae-3)
 - 📱 **حسابات التواصل:** [فيسبوك](https://www.facebook.com/alyosr.ae) · [إنستغرام](https://www.instagram.com/alyusr_cleaning) · [إكس (تويتر)](https://x.com/alyosruae) · [يوتيوب](https://www.youtube.com/@alyosrae) · [تيك توك](https://www.tiktok.com/@el.yusr_cleaning_uae)
 
 ## روابط التواصل والمصادر الرسمية
@@ -60,6 +60,18 @@
 - 📞 **اتصال مباشر:** `+971501415379`
 - 💬 **تواصل عبر واتساب:** [اضغط هنا للمراسلة](https://wa.me/971501415379)
 - 📱 **حسابات التواصل الاجتماعي:** [فيسبوك](https://www.facebook.com/alyosr.ae) · [إنستغرام](https://www.instagram.com/alyusr_cleaning) · [إكس (تويتر)](https://x.com/alyosruae) · [يوتيوب](https://www.youtube.com/@alyosrae) · [تيك توك](https://www.tiktok.com/@el.yusr_cleaning_uae)
+
+## أدلة وخدمات ذات صلة
+
+- [شركة اليسر لخدمات التنظيف ومكافحة الحشرات](ysr-services-cleaning-pest-control-3)
+- [رقم شركة تنظيف ومكافحة حشرات الإمارات](rqm-company-cleaning-pest-control-uae-3)
+- [شركة تنظيف منازل وفلل في الإمارات](cleaning-home-villa-uae-3)
+- [شركة تنظيف في دبي](cleaning-dubai-3)
+- [شركة تنظيف في أبوظبي](cleaning-abudhabi-2)
+- [شركة تنظيف في الشارقة](cleaning-sharjah-2)
+- [شركة تنظيف كنب ومفروشات في الإمارات](cleaning-sofa-wmfrwshat-uae-2)
+- [شركة تنظيف كنب في دبي](cleaning-sofa-dubai-2)
+
 
 ---
 [🏠 العودة إلى الفهرس الرئيسي للموسوعة](Home)

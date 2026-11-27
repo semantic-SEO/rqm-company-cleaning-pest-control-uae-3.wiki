@@ -1,0 +1,1 @@
+**اليسر الذهبية** — [الرئيسية](Home) · [الموقع الرسمي](https://alyosr.ae/) · [الدليل التفاعلي](https://alyosrae.github.io/ysr-hub/) · [فيسبوك](https://www.facebook.com/alyosr.ae) · [إنستغرام](https://www.instagram.com/alyusr_cleaning) · [إكس (تويتر)](https://x.com/alyosruae) · [يوتيوب](https://www.youtube.com/@alyosrae) · [تيك توك](https://www.tiktok.com/@el.yusr_cleaning_uae)
